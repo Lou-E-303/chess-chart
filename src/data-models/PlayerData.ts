@@ -1,7 +1,7 @@
 import { Federation } from './Federation';
 import type { RatingRecord } from './RatingRecord';
 
-export interface ChessPlayer {
+export interface PlayerData {
   id: string;
   name: string;
   federation: Federation;
