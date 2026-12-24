@@ -1,0 +1,63 @@
+
+:root {
+  color-scheme: dark;
+
+  /* Dark theme */
+  --bg: #16171d;
+  --surface: #22242d;
+  --text: #e5e7eb;
+  --text-muted: #9ca3af;
+  --border: #373944;
+  --accent: #a78bfa;
+
+  font-family: system-ui, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Light theme */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+
+    --bg: #f8f8f6;
+    --surface: #ffffff;
+    --text: #252525;
+    --text-muted: #777777;
+    --border: #dddddd;
+    --accent: #7040a0;
+  }
+}
+
+/* Basic page setup */
+* {
+  box-sizing: border-box;
+}
+
+main {
+  flex: 1;
+}
+
+header {
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+footer {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
