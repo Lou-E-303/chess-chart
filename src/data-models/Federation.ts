@@ -1,8 +1,16 @@
 export const Federation = {
-  ECF: 'ECF',
-  FIDE: 'FIDE',
-  USCF: 'USCF',
+  ECF: {
+    name: 'ECF',
+    flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
+  },
+  FIDE: {
+    name: 'FIDE',
+    flag: '🌐',
+  },
+  USCF: {
+    name: 'USCF',
+    flag: '🇺🇸',
+  },
 } as const
 
-export type Federation =
-  typeof Federation[keyof typeof Federation]
+export type Federation = keyof typeof Federation
