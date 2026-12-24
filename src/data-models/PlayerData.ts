@@ -1,4 +1,4 @@
-interface ChessPlayer {
+export interface ChessPlayer {
   id: string;
   name: string;
   federation: string;
