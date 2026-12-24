@@ -1,4 +1,5 @@
 export { Federation } from './Federation'
+export type { ECFPlayer, ECFPlayersResponse } from './ECFPlayer'
 export type { ECFGame } from './ECFGame'
 export type { ECFGamesResponse } from './ECFGamesResponse'
 export type { RatingRecord } from './RatingRecord'
